@@ -20,8 +20,10 @@ Bulk delete and archive multiple ChatGPT conversations at once — sidebar check
 
 ### From source (Chrome)
 
-1. `git clone` this repo and open `chrome://extensions`
-2. Enable **Developer mode** → **Load unpacked** → pick this folder
+1. `git clone　https://github.com/biaggii/chatgpt-multi-histories-deleter.git` this repo
+2. open Ｃhrome->settings->Extensions -> right top Enable Developer mode <img width="190" height="37" alt="image" src="https://github.com/user-attachments/assets/f045fa52-2954-4f36-b49e-986eb9eb4139" />
+`chrome://extensions`
+3. Enabled **Developer mode** → **Load unpacked** → pick this folder(path to git clone folder)
 
 ### Packaged builds
 
